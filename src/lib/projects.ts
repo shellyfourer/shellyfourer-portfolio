@@ -7,7 +7,6 @@ import imgPortfolio from '../../public/projects/shellyfourer.webp'
 // import imgCrossSellPms from '../../public/cross-sell-pms.png'
 // import imgPacman from '../../public/pacman.png'
 // import imgMusicPlayer from '../../public/music-player.png'
-// import imgShellsmate from '../../public/shellsmate.png'
 // import imgTaxManager from '../../public/tax-manager.png'
 
 export type ProjectCategory = 'designed+built' | 'e-commerce' | 'the-lab'
@@ -32,8 +31,8 @@ export const projects: Project[] = [
   {
     id: 'madpartygames',
     title: 'madpartygames.com',
-    subtitle: 'Shopify store for drinking, weed, erotic and family party games',
-    role: 'shopify development',
+    subtitle: 'custom-built Shopify store for board games, based in the Netherlands',
+    role: 'shopify theme development',
     stack: ['Shopify', 'Liquid', 'JavaScript', 'CSS'],
     category: 'e-commerce',
     filepath: '~/projects/e-commerce/madpartygames.liquid',
@@ -47,8 +46,8 @@ export const projects: Project[] = [
   {
     id: 'trainwithlyon',
     title: 'trainwithlyon.com',
-    subtitle: 'elite corporate personal trainer in London',
-    role: 'design + photoshoot + development — end to end',
+    subtitle: 'website for an elite personal trainer in London',
+    role: 'design, photoshoot and development, end to end',
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'Resend', 'Instagram API'],
     category: 'designed+built',
     filepath: '~/projects/designed+built/trainwithlyon.tsx',
@@ -61,8 +60,8 @@ export const projects: Project[] = [
   {
     id: 'kristina-fourer',
     title: 'kristinafourer.com',
-    subtitle: 'a personal blog with a voice of its own',
-    role: 'design + development — end to end',
+    subtitle: 'personal blog with a voice of its own',
+    role: 'design and development, end to end',
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'Supabase', 'Resend'],
     category: 'designed+built',
     filepath: '~/projects/designed+built/kristina-fourer.tsx',
@@ -75,8 +74,8 @@ export const projects: Project[] = [
   {
     id: 'portfolio',
     title: 'shellyfourer.com',
-    subtitle: 'this portfolio — every pixel intentional',
-    role: 'design + development — end to end',
+    subtitle: 'this portfolio, every pixel intentional',
+    role: 'design and development, end to end',
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'Framer Motion'],
     category: 'designed+built',
     filepath: '~/projects/designed+built/portfolio.tsx',
@@ -88,8 +87,8 @@ export const projects: Project[] = [
   {
     id: 'cross-sell-pms',
     title: 'cross-sell pms',
-    subtitle: 'product management system with cross-sell automation',
-    role: 'design + development — end to end',
+    subtitle: 'product management with cross-sell automation',
+    role: 'design and development, end to end',
     stack: ['Next.js', 'TypeScript', 'Spring Boot', 'Java 21', 'MySQL', 'Docker', 'JUnit 5'],
     category: 'designed+built',
     filepath: '~/projects/designed+built/cross-sell-pms.tsx',
@@ -102,8 +101,8 @@ export const projects: Project[] = [
   {
     id: 'tax-manager',
     title: 'freelance tax manager',
-    subtitle: 'income and tax manager for Lithuanian freelancers — multi-country planned',
-    role: 'design + development — end to end',
+    subtitle: 'tax tracking for Lithuanian freelancers',
+    role: 'design and development, end to end',
     stack: [
       'Next.js',
       'TypeScript',
@@ -127,7 +126,7 @@ export const projects: Project[] = [
   {
     id: 'roket',
     title: 'roket agency client work',
-    subtitle: 'Shopify, WordPress, and custom web builds for agency clients — details under NDA',
+    subtitle: 'agency client work, details under NDA',
     role: 'web development @ roket.lt',
     stack: ['Shopify', 'Liquid', 'WordPress', 'PHP', 'Next.js', 'TypeScript'],
     category: 'e-commerce',
@@ -140,15 +139,54 @@ export const projects: Project[] = [
 
   // the-lab
   {
+    id: 'distributed-mandelbrot',
+    title: 'distributed mandelbrot',
+    subtitle: 'Mandelbrot rendering split across multiple machines',
+    role: 'research project, in progress',
+    stack: ['TypeScript', 'Python', 'FastAPI', 'GitHub Actions'],
+    category: 'the-lab',
+    filepath: '~/projects/the-lab/coordinator.py',
+    url: 'github.com/shellyfourer/mendelbrot-distributed-computing',
+    href: 'https://github.com/shellyfourer/mendelbrot-distributed-computing',
+    version: 'v0.1',
+    status: 'wip',
+  },
+  {
+    id: 'security-detection-dashboard',
+    title: 'security detection dashboard',
+    subtitle: 'detecting command injection in application logs',
+    role: 'research project, in progress',
+    stack: ['C++', 'CMake'],
+    category: 'the-lab',
+    filepath: '~/projects/the-lab/detector.cpp',
+    url: 'github.com/shellyfourer/security-detection-dashboard',
+    href: 'https://github.com/shellyfourer/security-detection-dashboard',
+    version: 'v0.1',
+    status: 'wip',
+  },
+  {
+    id: 'atelier',
+    title: 'atelier',
+    subtitle: 'Claude skill that turns a brief into a full design system',
+    role: 'solo project',
+    stack: ['Claude Skills', 'Figma', 'HTML', 'CSS'],
+    category: 'the-lab',
+    filepath: '~/projects/the-lab/atelier.md',
+    url: 'github.com/shellyfourer/atelier',
+    href: 'https://github.com/shellyfourer/atelier',
+    version: 'v1.0.0',
+    status: 'live',
+  },
+  {
     id: 'pacman-clone',
     title: 'pacman clone',
-    subtitle: 'multi-map arcade classic — ghost AI, achievements, store, leaderboard, bonus fruits',
-    role: 'solo project — improving',
+    subtitle: 'multi-map arcade game with ghost AI and achievements',
+    role: 'solo project, actively improving',
     stack: ['C++', 'SFML', 'CMake'],
     category: 'the-lab',
     filepath: '~/projects/the-lab/pacman.cpp',
-    url: 'github.com/pratybos/project-shellyfourer',
-    href: 'https://github.com/pratybos/project-shellyfourer',
+    url: 'github.com/shellyfourer/pacman-clone',
+    href: 'https://github.com/shellyfourer/pacman-clone',
     // image: imgPacman,
     version: 'v2.0.0',
     status: 'wip',
@@ -156,9 +194,8 @@ export const projects: Project[] = [
   {
     id: 'music-player',
     title: 'music player',
-    subtitle:
-      'desktop audio player — shuffle, repeat, metadata, abstract backend for future API streaming',
-    role: 'solo project — improving',
+    subtitle: 'desktop audio player with shuffle, repeat and metadata',
+    role: 'solo project, actively improving',
     stack: ['C++', 'SFML', 'CMake'],
     category: 'the-lab',
     filepath: '~/projects/the-lab/player.cpp',
@@ -166,19 +203,6 @@ export const projects: Project[] = [
     href: 'https://github.com/shellyfourer/music-player',
     // image: imgMusicPlayer,
     version: 'v2.0.0',
-    status: 'wip',
-  },
-  {
-    id: 'shellsmate',
-    title: 'shellsmate',
-    subtitle: 'desktop companion — early stages',
-    role: 'solo project',
-    stack: ['C++', 'SFML', 'CMake'],
-    category: 'the-lab',
-    filepath: '~/projects/the-lab/shellsmate.cpp',
-    url: '~/projects/shellsmate',
-    // image: imgShellsmate,
-    version: 'v0.1',
     status: 'wip',
   },
 ]
