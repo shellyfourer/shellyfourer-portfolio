@@ -2,8 +2,8 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { projects } from '@/lib/projects'
 
-const featured = projects.find((p) => p.id === 'anybatch')!
-const sideProjects = ['trainwithlyon', 'makeyourown', 'kristina-fourer'].map(
+const featured = projects.find((p) => p.id === 'madpartygames')!
+const sideProjects = ['trainwithlyon', 'kristina-fourer', 'portfolio'].map(
   (id) => projects.find((p) => p.id === id)!
 )
 

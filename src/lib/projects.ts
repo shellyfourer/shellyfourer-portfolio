@@ -1,13 +1,9 @@
 import type { StaticImageData } from 'next/image'
 
-import imgTrainWithLyon from '../../public/projects/trainwithlyon.png'
-import imgKristinaFourer from '../../public/projects/kristinafourer.png'
-import imgPortfolio from '../../public/projects/shellyfourer.png'
-import imgMakeYourOwn from '../../public/projects/makeyourown.png'
-import imgPinkpharma from '../../public/projects/pinkpharma.png'
-import imgFilladerm from '../../public/projects/filladerm.png'
-import imgAnybatch from '../../public/projects/anybatch.png'
-// import imgKelioniuIntelektas from '../../public/kelioniuintelektas.png'
+import imgMadPartyGames from '../../public/projects/madpartygames.webp'
+import imgTrainWithLyon from '../../public/projects/trainwithlyon.webp'
+import imgKristinaFourer from '../../public/projects/kristinafourer.webp'
+import imgPortfolio from '../../public/projects/shellyfourer.webp'
 // import imgCrossSellPms from '../../public/cross-sell-pms.png'
 // import imgPacman from '../../public/pacman.png'
 // import imgMusicPlayer from '../../public/music-player.png'
@@ -32,21 +28,21 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  // featured
   {
-    id: 'anybatch',
-    title: 'anybatch.com',
-    subtitle: 'Coming soon',
-    role: 'development @ roket.lt',
-    stack: ['Next.js', 'TypeScript', 'NestJS'],
+    id: 'madpartygames',
+    title: 'madpartygames.com',
+    subtitle: 'Shopify store for drinking, weed, erotic and family party games',
+    role: 'shopify development',
+    stack: ['Shopify', 'Liquid', 'JavaScript', 'CSS'],
     category: 'e-commerce',
-    filepath: '~/projects/e-commerce/anybatch.tsx',
-    url: 'anybatch.com',
-    href: 'https://anybatch.com',
-    image: imgAnybatch,
-    version: 'v1.0.0-wip',
-    status: 'wip',
+    filepath: '~/projects/e-commerce/madpartygames.liquid',
+    url: 'madpartygames.com',
+    href: 'https://madpartygames.com',
+    image: imgMadPartyGames,
+    version: 'v1.0.0',
+    status: 'live',
   },
-
   // designed+built
   {
     id: 'trainwithlyon',
@@ -129,85 +125,19 @@ export const projects: Project[] = [
 
   // e-commerce
   {
-    id: 'makeyourown',
-    title: 'makeyourown.se',
-    subtitle: 'full Shopify rebuild — replacing legacy site',
-    role: 'shopify development @ roket.lt',
-    stack: ['Liquid', 'JavaScript', 'CSS'],
+    id: 'roket',
+    title: 'roket agency client work',
+    subtitle: 'Shopify, WordPress, and custom web builds for agency clients — details under NDA',
+    role: 'web development @ roket.lt',
+    stack: ['Shopify', 'Liquid', 'WordPress', 'PHP', 'Next.js', 'TypeScript'],
     category: 'e-commerce',
-    filepath: '~/projects/e-commerce/makeyourown.liquid',
-    url: 'makeyourown.se',
-    href: 'https://makeyourown.se/',
-    image: imgMakeYourOwn,
-    version: 'v2.0.0',
-    status: 'live',
-  },
-  {
-    id: '1stop',
-    title: '1stop.lt',
-    subtitle: 'full Shopify rebuild — replacing legacy site',
-    role: 'shopify development @ roket.lt',
-    stack: ['Liquid', 'JavaScript', 'CSS'],
-    category: 'e-commerce',
-    filepath: '~/projects/e-commerce/1stop.liquid',
-    url: 'wip @ roket.lt',
-    // image: img1stop,
-    version: 'v2.0.0-wip',
-    status: 'wip',
-  },
-  {
-    id: 'pinkpharma',
-    title: 'pinkpharma.lt',
-    subtitle: 'new landing page + custom Excel-to-menu WordPress plugin',
-    role: 'wordpress development @ roket.lt',
-    stack: ['WordPress', 'PHP', 'Elementor', 'JavaScript', 'CSS'],
-    category: 'e-commerce',
-    filepath: '~/projects/e-commerce/pinkpharma.php',
-    url: 'pinkpharma.lt',
-    href: 'https://pinkpharma.lt',
-    image: imgPinkpharma,
-    version: 'v2.0.0',
-    status: 'live',
-  },
-  {
-    id: 'kelioniuintelektas',
-    title: 'kelioniuintelektas.lt',
-    subtitle: 'travel platform for curated trips — transitioning from iframe',
-    role: 'wordpress development @ roket.lt',
-    stack: ['WordPress', 'PHP', 'JavaScript', 'CSS', 'APIs'],
-    category: 'e-commerce',
-    filepath: '~/projects/e-commerce/kelioniuintelektas.php',
-    url: 'wip @ roket.lt',
-    // image: imgKelioniuIntelektas,
-    version: 'v2.0.0-wip',
-    status: 'wip',
-  },
-  {
-    id: 'cellseed',
-    title: 'cellseed.com',
-    subtitle: 'shopify build in progress',
-    role: 'shopify development @ roket.lt',
-    stack: ['Shopify', 'Liquid', 'JavaScript', 'CSS'],
-    category: 'e-commerce',
-    filepath: '~/projects/e-commerce/cellseed.liquid',
-    url: 'wip @ roket.lt',
-    version: 'v1.0.0-wip',
-    status: 'wip',
-  },
-  {
-    id: 'filladerm',
-    title: 'filladerm.com',
-    subtitle: 'new WordPress pages built as part of roket agency delivery',
-    role: 'wordpress development @ roket agency',
-    stack: ['WordPress', 'PHP', 'Elementor', 'JavaScript', 'CSS'],
-    category: 'e-commerce',
-    filepath: '~/projects/e-commerce/filladerm.php',
-    url: 'filladerm.com',
-    href: 'https://filladerm.com',
-    image: imgFilladerm,
+    filepath: '~/projects/e-commerce/roket.nda',
+    url: 'roket.lt',
+    href: 'https://roket.lt',
     version: 'v1.0.0',
     status: 'live',
   },
+
   // the-lab
   {
     id: 'pacman-clone',

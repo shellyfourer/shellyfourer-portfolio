@@ -19,7 +19,7 @@ function categoryCount(cat: Category) {
   return projects.filter((p) => p.category === cat).length
 }
 
-function WipPlaceholder({ title, size = 'md' }: { title: string; size?: 'sm' | 'md' }) {
+function WipPlaceholder({ project, size = 'md' }: { project: Project; size?: 'sm' | 'md' }) {
   const isSm = size === 'sm'
   return (
     <div
@@ -32,13 +32,15 @@ function WipPlaceholder({ title, size = 'md' }: { title: string; size?: 'sm' | '
     >
       <div className="absolute inset-0 bg-black/10" />
       <div className="relative flex flex-col items-center gap-1.5 px-6 text-center">
-        <span
-          className={`font-sans font-medium tracking-[0.2em] uppercase ${isSm ? 'text-[9px]' : 'text-[11px]'} text-white/55`}
-        >
-          coming soon
-        </span>
+        {project.status === 'wip' && (
+          <span
+            className={`font-sans font-medium tracking-[0.2em] uppercase ${isSm ? 'text-[9px]' : 'text-[11px]'} text-white/55`}
+          >
+            coming soon
+          </span>
+        )}
         <span className={`font-sans font-semibold ${isSm ? 'text-xs' : 'text-base'} text-white/90`}>
-          {title}
+          {project.title}
         </span>
       </div>
     </div>
@@ -66,7 +68,7 @@ function SmallCard({ project }: { project: Project }) {
             className="w-full h-full object-cover object-top"
           />
         ) : (
-          <WipPlaceholder title={project.title} size="sm" />
+          <WipPlaceholder project={project} size="sm" />
         )}
       </div>
     </div>
@@ -99,7 +101,7 @@ function FocusedCard({ project }: { project: Project }) {
             className="w-full h-full object-cover object-top"
           />
         ) : (
-          <WipPlaceholder title={project.title} />
+          <WipPlaceholder project={project} />
         )}
       </div>
 
